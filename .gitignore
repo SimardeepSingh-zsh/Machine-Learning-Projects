@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+# Generated data and trained models
+data.csv
+*.joblib
+models/
